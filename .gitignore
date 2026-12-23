@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SHA256SUMS
+!/reproduce.py
+!/verify.py
+!/requirements*.txt
+!/Code/
+!/Code/*.py
